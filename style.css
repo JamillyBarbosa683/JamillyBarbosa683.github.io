@@ -1,0 +1,179 @@
+
+/* ESTILO GERAL */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: Arial, Helvetica, sans-serif;
+  background: #f7f3ff;
+  color: #35234d;
+  line-height: 1.7;
+}
+
+/* CABEÇALHO */
+.cabecalho {
+  background: linear-gradient(135deg, #4b1685, #8e44ad, #bd7be8);
+  color: white;
+  text-align: center;
+  padding: 65px 20px;
+}
+
+.destaque {
+  font-size: 14px;
+  font-weight: bold;
+  letter-spacing: 4px;
+  margin-bottom: 15px;
+}
+
+.cabecalho h1 {
+  font-size: 42px;
+  margin-bottom: 10px;
+}
+
+.subtitulo {
+  font-size: 19px;
+  margin-bottom: 30px;
+}
+
+nav {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 12px;
+}
+
+nav a {
+  color: white;
+  text-decoration: none;
+  padding: 10px 18px;
+  border: 1px solid rgba(255,255,255,0.6);
+  border-radius: 25px;
+  transition: 0.3s;
+}
+
+nav a:hover {
+  background: white;
+  color: #64259b;
+}
+
+/* SEÇÕES */
+main {
+  max-width: 1050px;
+  margin: 35px auto;
+  padding: 0 20px;
+}
+
+section {
+  background: white;
+  padding: 35px;
+  margin-bottom: 25px;
+  border-radius: 18px;
+  box-shadow: 0 5px 20px rgba(75,22,133,0.08);
+}
+
+section h2 {
+  color: #702da5;
+  font-size: 27px;
+  margin-bottom: 18px;
+  border-left: 5px solid #b56be0;
+  padding-left: 12px;
+}
+
+section p {
+  margin-bottom: 12px;
+}
+
+/* HABILIDADES */
+.etiqueta {
+  display: inline-block;
+  background: #efe1ff;
+  color: #63248d;
+  padding: 7px 15px;
+  border-radius: 20px;
+  margin: 5px 5px 5px 0;
+  font-size: 14px;
+  font-weight: bold;
+}
+
+/* PROJETOS */
+.lista-projetos {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 22px;
+  margin-top: 25px;
+}
+
+.cartao {
+  background: #fbf8ff;
+  border: 1px solid #ead9fa;
+  border-radius: 16px;
+  padding: 25px;
+  transition: 0.3s;
+}
+
+.cartao:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 8px 20px rgba(75,22,133,0.12);
+}
+
+.icone-projeto {
+  font-size: 35px;
+  margin-bottom: 10px;
+}
+
+.cartao h3 {
+  color: #702da5;
+  margin-bottom: 12px;
+}
+
+.link-projeto {
+  margin-top: 18px;
+}
+
+.link-projeto a,
+#contato a {
+  color: #702da5;
+  font-weight: bold;
+  text-decoration: none;
+}
+
+.link-projeto a:hover,
+#contato a:hover {
+  text-decoration: underline;
+}
+
+/* RODAPÉ */
+footer {
+  background: #35104f;
+  color: white;
+  text-align: center;
+  padding: 25px;
+  margin-top: 40px;
+}
+
+/* CELULAR */
+@media (max-width: 600px) {
+  .cabecalho {
+    padding: 45px 15px;
+  }
+
+  .cabecalho h1 {
+    font-size: 30px;
+  }
+
+  .subtitulo {
+    font-size: 16px;
+  }
+
+  section {
+    padding: 23px;
+  }
+
+  section h2 {
+    font-size: 23px;
+  }
+}
